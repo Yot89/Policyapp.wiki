@@ -1,5 +1,3 @@
-Policy App content<br>
-<br>
 1.Created for entertainment purposes only. <br>
 2.The game is only a memory of the gameplay situation.<br>
 3.The game is made to understand the rules and regulations of playing the game.<br>
